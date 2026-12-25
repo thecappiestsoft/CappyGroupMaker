@@ -1,6 +1,6 @@
-# KapiGroupMaker – podział klasy na grupy
+# CappyGroupMaker – podział klasy na grupy
 
-**Aplikacja: https://app.cappysoft.pl/KapiGroupMaker/**
+**Aplikacja: https://app.cappysoft.pl/CappyGroupMaker/**
 
 Narzędzie dla nauczyciela. Odznaczasz nieobecnych, wybierasz wielkość grup, a kapibary dzielą klasę. Grupy różnią się wielkością najwyżej o jedną osobę.
 
@@ -9,7 +9,7 @@ Otwórz `index.html` w przeglądarce. Nie trzeba niczego instalować ani zakład
 ## Co jest w środku
 
 - **Losowanie:** zwykłe, „nowe składy” (unika osób, które już razem pracowały) albo wyrównane według poziomu.
-- **Reguły:** razem i nie razem, także wczytane z KapiSeatPlan.
+- **Reguły:** razem i nie razem, także wczytane z CappySeatPlan.
 - **Role:** pierwszeństwo mają osoby, które dawno danej roli nie miały.
 - **Poprawki:** przeciąganie, zamiana dwóch osób, kłódka, wyrównanie grup po zmianie obecności, cofanie.
 - **Rzutnik:** duże karty grup i ponowne losowanie z limitem.
