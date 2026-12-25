@@ -1,5 +1,7 @@
 # CappyGroupMaker – podział klasy na grupy
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyGroupMaker na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappygroupmaker/)
+
 **Aplikacja: https://app.cappysoft.pl/CappyGroupMaker/**
 
 Narzędzie dla nauczyciela. Odznaczasz nieobecnych, wybierasz wielkość grup, a kapibary dzielą klasę. Grupy różnią się wielkością najwyżej o jedną osobę.
